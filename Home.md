@@ -7,7 +7,7 @@ Links to each Ferret trac ticket on dunkel and corresponding GitHub issue can be
 
 A simple text file with format Trac:### => GitHub:### can be downloaded as a file from [ferret_trac2github_issue_numbers.txt](https://github.com/NOAA-PMEL/Ferret/files/1522928/ferret_trac2github_issue_numbers.txt)
 
-The script that performed this translation user a far-too generic regular expression to convert Trac links to markdown links.  The regular expression replacement performed was:
+The script that performed this translation used a far-too-generic regular expression to convert Trac links to markdown links.  The regular expression replacement performed was:
 ```
     '\[([^ ]+) ([^\]]+)\]'  =>  '[$2]($1)'
 ```
