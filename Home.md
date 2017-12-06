@@ -19,7 +19,7 @@ Which in English means something:
     non-] stuff (group 2), and finally a
     ]
 ```
-is changed into:
+was changed into:
 ```
     [, followed by
     group 2 stuff, then
@@ -31,7 +31,7 @@ So something like:
 ```
     a[1] b[2]
 ```
-is changed into:
+was changed into:
 ```
     a[b[2](1])
 ```
