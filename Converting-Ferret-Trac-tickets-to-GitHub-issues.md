@@ -1,7 +1,5 @@
-The list of Ferret trac tickets on dunkel and their corresponding GitHub issue can be download from  
-[ferret_trac2github_issue_links.txt](https://github.com/NOAA-PMEL/Ferret/files/1522938/ferret_trac2github_issue_links.txt)  
-A simple text file with format Trac:### => GitHub:### can be downloaded as a file from  
-[ferret_trac2github_issue_numbers.txt](https://github.com/NOAA-PMEL/Ferret/files/1522928/ferret_trac2github_issue_numbers.txt)  
+The list of Ferret trac tickets on dunkel and their corresponding GitHub issue can be download from [ferret_trac2github_issue_links.txt](https://github.com/NOAA-PMEL/Ferret/files/1522938/ferret_trac2github_issue_links.txt)  
+A simple text file with format Trac:### => GitHub:### can be downloaded as a file from [ferret_trac2github_issue_numbers.txt](https://github.com/NOAA-PMEL/Ferret/files/1522928/ferret_trac2github_issue_numbers.txt)  
 For Trac ticket numbers 1505 and greater, subtract 728 to get the GitHub issue number, or use the lists.  
 Trac ticket numbers below 1505 have gaps, so you will need to use the lists.
 
