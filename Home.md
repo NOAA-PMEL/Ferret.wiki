@@ -1,38 +1,5 @@
-Welcome to the Ferret wiki!
+## Topics
 
-### Ferret Trac tickets to GitHub issues
+#### [Finding the GitHub issue corresponding to the Trac ticket](https://github.com/NOAA-PMEL/Ferret/wiki/Converting-Ferret-Trac-tickets-to-GitHub-issues)
 
-Links to each Ferret trac ticket on dunkel and corresponding GitHub issue can be found on the Ferret wiki page [Ferret Trac Ticket to GitHub Issue Numbers](https://github.com/NOAA-PMEL/Ferret/wiki/Ferret-Trac-Ticket-to-GitHub-Issue-Numbers) or downloaded as a file from [ferret_trac2github_issue_links.txt](https://github.com/NOAA-PMEL/Ferret/files/1522938/ferret_trac2github_issue_links.txt)
-
-
-A simple text file with format Trac:### => GitHub:### can be downloaded as a file from [ferret_trac2github_issue_numbers.txt](https://github.com/NOAA-PMEL/Ferret/files/1522928/ferret_trac2github_issue_numbers.txt)
-
-The script that performed this translation used a far-too-generic regular expression to convert Trac links to markdown links.  The regular expression replacement performed was:
-```
-    '\[([^ ]+) ([^\]]+)\]'  =>  '[$2]($1)'
-```
-Which in English means something:
-```
-    starting with [, followed by
-    non-space stuff (group 1), then a
-    space, then
-    non-] stuff (group 2), and finally a
-    ]
-```
-was changed into:
-```
-    [, followed by
-    group 2 stuff, then
-    ](, then
-    group 1 stuff, and finally a
-    )
-```
-So something like:
-```
-    a[1] b[2]
-```
-was changed into:
-```
-    a[b[2](1])
-```
-where group 1 stuff is `1]` and group 2 stuff is `b[2`.
+#### [Using a Ferret branch](https://github.com/NOAA-PMEL/Ferret/wiki/Working-on-a-Ferret-branch-other-than-master)
