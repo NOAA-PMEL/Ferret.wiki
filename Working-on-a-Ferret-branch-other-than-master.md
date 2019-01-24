@@ -32,11 +32,15 @@ Then you execute ```git pull```, it updates all information about the repository
 show updates from the master of other branches), but only changes applicable to your branch 
 will be seen and you will still be in your branch.
 
-If you wish to incorporate new changes in the master branch into your branch:
+If you wish to incorporate new changes in the master branch into your branch, first
+```code
+<~/git/ferret_dsg> % git pull
+```
+to update your local repository so it knows about any changes in the master branch, then
 ```code
 <~/git/ferret_dsg> % git merge origin/master
 ```
-will pull in those changes.
+to merge in the changes in the master branch into your current (dsg) branch.
 If there are any incompatibilities, you will need to resolve those issues and commit the changes.
 If there the merge went cleanly, it will automatically go to the commit 
 (add ```--no-commit``` if you want look at the results on the merge before committing them).
