@@ -16,7 +16,8 @@ This clones the repository as usual, but instead of checking out the master bran
   remotes/origin/dsg
   remotes/origin/master
 ```
-One can checkout and switch (in place) between any of the branches in a clone of the repository.
+
+> One can checkout and switch (in place) between any of the branches in a clone of the repository.
 So one could have a single clone of the GitHub Ferret repository and use that for all branches,
 which is probably more typical for GitHub users.
 But (at this time) I prefer keeping separate clones (more like subversion) to ensure I do not
