@@ -9,7 +9,7 @@ This clones the repository as usual, but instead of checking out the master bran
 <~/git> % cd ferret_dsg
 <~/git/ferret_dsg> % git branch
 * dsg
-% git branch -a
+<~/git/ferret_dsg> % git branch -a
 * dsg
   remotes/origin/HEAD -> origin/master
   remotes/origin/aggaxes
@@ -33,7 +33,7 @@ will be seen and you will still be in your branch.
 
 If you wish to incorporate new changes in the master branch into your branch:
 ```code
-git merge origin/master
+<~/git/ferret_dsg> % git merge origin/master
 ```
 will pull in those changes.
 If there are any incompatibilities, you will need to resolve those issues and commit the changes.
